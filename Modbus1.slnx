@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Modbus1/Modbus1.csproj" />
+  <Project Path="Modbus2/Modbus2.csproj" />
+  <Project Path="Modbus3/Modbus3.csproj" />
+  <Project Path="Modbus4/Modbus4.csproj" />
+</Solution>

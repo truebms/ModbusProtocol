@@ -1,0 +1,3 @@
+﻿namespace Modbus1.Entities;
+
+public record EnergyData { public int DeviceId { get; init; } public DateTime Timestamp { get; init; } public float Voltage { get; init; } public float Current { get; init; } public float Power { get; init; } public uint Energy { get; init; } public float Frequency { get; init; } public float PowerFactor { get; init; } public byte Status { get; init; } public byte LoadPercentage { get; init; } }

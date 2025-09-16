@@ -1,0 +1,6 @@
+@Modbus4_HostAddress = http://localhost:5065
+
+GET {{Modbus4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
